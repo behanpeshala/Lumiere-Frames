@@ -162,7 +162,7 @@ export default function Footer() {
         {/* BOTTOM COPYRIGHT */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400 font-light">
           <p>
-            © {new Date().getFullYear()} LUMIERE FRAMES. All Rights Reserved. Crafted with passion in Sri Lanka.
+            © 2026 LUMIERE FRAMES. All Rights Reserved. Crafted with passion in Sri Lanka.
           </p>
 
           <a
